@@ -160,7 +160,7 @@ AIChatFlutter - это мультиплатформенное приложени
 
 1. Клонируйте репозиторий:
    ```bash
-   git clone <url_репозитория>
+   git clone <https://github.com/azamatbugov96/AIChatFlutter.git>
    cd AIChatFlutter
    ```
 2. Установите зависимости:
